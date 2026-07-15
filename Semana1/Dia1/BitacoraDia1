@@ -1,0 +1,12 @@
+#Semana1 dia1
+Promp:
+En base a este codigo Genera 5 funciones puras (conversión de unidades, detección de umbral, serialización)
+
+La IA propuso realizar todo el codigo en conjunto, por temas de organizacion decidi implementar dos codigos, el de clases
+y el de las funciones puras.
+Utilice los 5 ejemplos propuestos por la IA unicamente cambiando nombres para un entendimiento mas claro de que operacion 
+realiza cada funcion pura. 
+
+La IA queria forzar cambios en mi estructura uniendo ambos codigos en uno, decidi quedarme con dos codigos por separado
+
+
