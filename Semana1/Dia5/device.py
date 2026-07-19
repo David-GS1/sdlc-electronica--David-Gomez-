@@ -14,7 +14,7 @@ class UARTDevice:
         self.is_conected = False
     
     def read_and_parse(self, raw_data: bytes) -> dict:
-        if self.is_conected == False:
+        if not self.is_conected:
             raise RuntimeError("EL DISPOSITIVO NO ESTA CONECTADO")
         if self.parse.can_parse(raw_data):
             return self.parse.parse(raw_data)
